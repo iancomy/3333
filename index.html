@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central de Atividades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <div class="server-header">
+            <div class="server-mark">CA</div>
+            <div>
+                <strong>Central de Atividades</strong>
+                <span>Área dos professores</span>
+            </div>
+        </div>
+
+        <nav class="side-nav">
+
+            <button class="nav-link" onclick="showHome()">
+                🏠 Página inicial
+            </button>
+
+            <div class="section-heading">MATÉRIAS E PROFESSORES</div>
+
+            <div id="teacherList"></div>
+
+        </nav>
+
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div id="breadcrumb">Central de Atividades / Início</div>
+        </header>
+
+        <section id="homeView" class="content">
+
+            <div class="hero">
+
+                <span>SUA CENTRAL ESCOLAR</span>
+
+                <h1>
+                    Central de<br>
+                    <em>Atividades.</em>
+                </h1>
+
+                <p>
+                    Encontre seus professores e consulte as atividades
+                    de cada matéria em um só lugar.
+                </p>
+
+                <button onclick="document.getElementById('quickGrid').scrollIntoView({behavior:'smooth'})">
+                    Ver professores →
+                </button>
+
+            </div>
+
+            <h2>Informações</h2>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <strong>20</strong>
+                    <span>Professores</span>
+                </div>
+
+                <div class="stat-card">
+                    <strong>24</strong>
+                    <span>Matérias</span>
+                </div>
+
+            </div>
+
+            <h2>Professores</h2>
+
+            <div id="quickGrid" class="quick-grid"></div>
+
+        </section>
+
+        <section id="teacherView" class="content hidden">
+
+            <div class="teacher-banner">
+
+                <div class="large-folder">📁</div>
+
+                <div>
+                    <span>PASTA DO PROFESSOR</span>
+                    <h1 id="teacherName">Professor</h1>
+                    <p id="teacherMeta"></p>
+                </div>
+
+            </div>
+
+            <h2>Matérias</h2>
+
+            <div id="subjectGrid" class="subject-grid"></div>
+
+        </section>
+
+        <footer>
+            Central de Atividades • Organização escolar.
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
